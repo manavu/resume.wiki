@@ -16,6 +16,7 @@ Welcome to the resume wiki!
 - CSS
 - Perl（解析して少しカスタマイズできる程度）
 - SQL
+- SQL/CLR（SQL Server専用のストアドプロシージャ拡張）
 - Objective-C（iPad向けに簡単なカードゲームを作った程度）
 
 # 使用可能なツール類
@@ -34,9 +35,10 @@ Welcome to the resume wiki!
 
 # 使用可能なインフラ
 - Windows Server 2016(これより前は触ってます)
-- CentOS 6, 7
+- CentOS 5, 6, 7
 - SQL Server 2016（これより前は触ってます）
 - Microsoft Azure (Storageは運用経験あり。そのほかは軽く触った程度)
+- MySQL 5.7 （これより前は触ってます）
 
 # 自信を持って人より秀でていると言える点（転職ドラフトと同じ）
 - 学習能力
