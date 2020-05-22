@@ -32,9 +32,9 @@ Welcome to the resume wiki!
 - EntityFramework(ORM)
 
 # 使用可能なインフラ
-- Windows Server 2016()
-- CentOS 6
-- SQL Server
+- Windows Server 2016(これより前は触ってます)
+- CentOS 6, 7
+- SQL Server 2016（これより前は触ってます）
 - Microsoft Azure (Storageは運用経験あり。そのほかは軽く触った程度)
 
 # 自信を持って人より秀でていると言える点（転職ドラフトと同じ）
