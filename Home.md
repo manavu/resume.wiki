@@ -18,6 +18,7 @@ Welcome to the resume wiki!
 - SQL
 - SQL/CLR（SQL Server専用のストアドプロシージャ拡張）
 - Objective-C（iPad向けに簡単なカードゲームを作った程度）
+- PowerShell（簡単なバッチ処理程度）
 
 # 使用可能なツール類
 - Visual Studio (メインで使ってます)
