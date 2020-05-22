@@ -2,6 +2,35 @@ Welcome to the resume wiki!
 
 まだまだ書いてない部分が多いです。
 
+# 使用可能言語
+- C++
+- C++/CLI
+- Z80アセンブラ
+- VBScript（ClassicASP）
+- VB6
+- C#
+- PHP
+- JavaScript
+- HTML
+- CSS
+- Perl（解析して少しカスタマイズできる程度）
+- SQL
+
+# 使用可能なフレームワークとか
+- .NET Framework
+- ASP.NET MVC
+- ASP.NET Core
+- EntityFramework(ORM)
+
+# 自信を持って人より秀でていると言える点（転職ドラフトと同じ）
+- 学習能力
+- 分析力
+- 問題解決力  
+
+# 苦手な点
+- デザイン能力
+
+# 職歴
 1999年～2001年 [[株式会社アルファドリーム]]
 
 2001年～2006年 [[コモンディア株式会社]]
