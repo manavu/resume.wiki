@@ -16,6 +16,7 @@ Welcome to the resume wiki!
 - CSS
 - Perl（解析して少しカスタマイズできる程度）
 - SQL
+- Objective-C（iPad向けに簡単なカードゲームを作った程度）
 
 # 使用可能なツール類
 - Visual Studio (メインで使ってます)
