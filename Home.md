@@ -8,19 +8,34 @@ Welcome to the resume wiki!
 - Z80アセンブラ
 - VBScript（ClassicASP）
 - VB6
-- C#
-- PHP
+- VB.NET
+- C# (7.3くらいまで)
+- PHP（5.6くらいまで）
 - JavaScript
 - HTML
 - CSS
 - Perl（解析して少しカスタマイズできる程度）
 - SQL
 
+# 使用可能なツール類
+- Visual Studio (メインで使ってます)
+- Visual Studio Code
+- git
+- SVN
+- Redmine （チケット開発駆動に使ってます）
+
 # 使用可能なフレームワークとか
-- .NET Framework
+- .NET Framework(デスクトップアプリやコンソール等)
 - ASP.NET MVC
-- ASP.NET Core
+- ASP.NET WebAPI
+- ASP.NET Core MVC
 - EntityFramework(ORM)
+
+# 使用可能なインフラ
+- Windows Server 2016()
+- CentOS 6
+- SQL Server
+- Microsoft Azure (Storageは運用経験あり。そのほかは軽く触った程度)
 
 # 自信を持って人より秀でていると言える点（転職ドラフトと同じ）
 - 学習能力
