@@ -26,7 +26,7 @@ Welcome to the resume wiki!
 - SVN
 - Redmine （チケット開発駆動に使ってます）
 
-# 使用可能なフレームワークとか
+# 使用可能なフレームワークやライブラリとか
 - .NET Framework(デスクトップアプリやコンソール等)
 - ASP.NET MVC
 - ASP.NET WebAPI
