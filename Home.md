@@ -14,7 +14,7 @@ Welcome to the resume wiki!
 - JavaScript
 - HTML
 - CSS
-- Perl（解析して少しカスタマイズできる程度）
+- Perl（ソースを解析して少しカスタマイズできる程度）
 - SQL
 - SQL/CLR（SQL Server専用のストアドプロシージャ拡張）
 - Objective-C（iPad向けに簡単なカードゲームを作った程度）
@@ -28,11 +28,14 @@ Welcome to the resume wiki!
 - Redmine （チケット開発駆動に使ってます）
 
 # 使用可能なフレームワークやライブラリとか
+- MFC/ATL
 - .NET Framework(デスクトップアプリやコンソール等)
 - ASP.NET MVC
 - ASP.NET WebAPI
 - ASP.NET Core MVC
-- EntityFramework(ORM)
+- Entity Framework(ORM)
+- DirectX
+- DirectShow
 
 # 使用可能なインフラ
 - Windows Server 2016(これより前は触ってます)
