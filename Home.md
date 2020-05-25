@@ -1,5 +1,3 @@
-Welcome to the resume wiki!
-
 まだまだ書いてない部分が多いです。
 
 # 目標や野望
