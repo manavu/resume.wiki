@@ -64,10 +64,10 @@
 - ASP.NET WebAPI
 - ASP.NET Core MVC
 - Entity Framework(ORM)
-- DirectX
+- DirectX 11
 - DirectShow
 - jQuery
-- Vue.js
+- Vue.js (Nuxt.js)
 - bootstrap
 
 # 使用可能なインフラ
